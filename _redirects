@@ -11,6 +11,4 @@ http://centraloutreachhub.netlify.app/*   https://centraloutreachhub.ca/:splat  
 
 # Giving Tuesday: /tuesday is now a real page (tuesday.html) so Facebook can build a link preview.
 
-# Short link for Getting Better Together workshop registration. 302 so the form can change later.
-/workshops  https://forms.gle/TS2C3i6uSogqrVzx6  302
-/workshops/  https://forms.gle/TS2C3i6uSogqrVzx6  302
+# Getting Better Together: /workshops is now a real page (workshops.html) with a clickable registration poster.

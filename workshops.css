@@ -1,0 +1,31 @@
+/* Page-specific layout. Shared navigation, buttons, colours and footer use site.css. */
+.workshops-main { padding-top: 54px; padding-bottom: 64px; }
+.workshops-intro { max-width: 730px; display: grid; gap: 16px; margin-bottom: 45px; }
+.workshops-label { font: 600 15px/1.3 var(--body); color: var(--gold); }
+.workshops-intro h1, .workshops-detail h2 { font-family: "Besley", Georgia, serif; font-weight: 800; line-height: 1.12; letter-spacing: -.035em; }
+.workshops-intro h1 { font-size: clamp(36px, 6vw, 64px); color: var(--paper); }
+.workshops-intro h1 span { color: var(--gold); }
+.workshops-lead { font-size: clamp(18px, 3vw, 23px); }
+.workshops-intro > p:last-child { color: var(--cover-soft); }
+.workshop-event { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: 44px; align-items: start; padding-top: 33px; border-top: 1px solid var(--gold); }
+.workshops-detail { display: grid; gap: 18px; padding-top: 6px; }
+.workshops-detail h2 { font-size: clamp(29px, 4vw, 43px); color: var(--paper); font-weight: 600; }
+.workshops-facts { display: grid; gap: 15px; margin: 2px 0 8px; }
+.workshops-facts > div { display: grid; grid-template-columns: 4.1rem minmax(0, 1fr); gap: 8px; align-items: start; }
+.workshops-facts dt { font-weight: 600; color: var(--gold); }
+.workshops-facts dd { margin: 0; }
+.workshops-register { justify-self: start; font-family: var(--body); font-weight: 600; }
+.workshops-help { font-size: 15px; color: var(--cover-soft); }
+.workshops-help a, .workshops-poster figcaption a { color: var(--gold); text-underline-offset: 3px; }
+.workshops-poster { margin: 0; }
+.workshops-poster > a { display: block; }
+.workshops-poster img { display: block; width: 100%; height: auto; background: var(--paper); }
+.workshops-poster > a:hover { outline: 2px solid var(--gold); outline-offset: 4px; }
+.workshops-poster figcaption { padding-top: 12px; }
+.topbar nav a[aria-current="page"] { color: var(--gold); }
+@media (max-width: 760px) {
+  .workshops-main { padding-top: 34px; padding-bottom: 40px; }
+  .workshops-intro { margin-bottom: 30px; }
+  .workshop-event { grid-template-columns: minmax(0, 1fr); gap: 28px; padding-top: 26px; }
+  .workshops-poster { max-width: 480px; }
+}
