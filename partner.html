@@ -53,11 +53,8 @@
 
 <main id="main" class="in pages">
 
-  <!-- Only two destinations belong on this page. Both go to the Hub's partner portal on Google, in a new tab.
-       The portal checks who is signed in and decides what they can open. Keep account lists and access
-       decisions off this page. The second link needs its "?service=facility" ending to open the work request.
-       Use the plain "/macros/s/" address. Never paste one that contains "/u/1/", "/a/" and a domain name,
-       "authuser" or any other part tied to one person's Google account. -->
+  <!-- Keep identities off the site. Google verifies sign-in and both forms restrict responders.
+       Keep both request forms usable without JavaScript or the availability calendar. -->
 
   <section class="page">
     <h2>Request a room</h2>
@@ -65,7 +62,17 @@
     <div class="callout">
       <p>Your booking is confirmed only when the Hub emails you.</p>
     </div>
-    <div class="btns"><a class="btn gold" href="https://script.google.com/macros/s/AKfycbyUyNCSTrgCuya7btp1zqbIKAN9_x6yAuNqDybGqSPuZIiXAFYvBjJXtV7VYePo3nWE/exec" target="_blank" rel="noopener noreferrer" aria-label="Check availability and request a room (opens in a new tab)">Check availability and request a room</a></div>
+    <div id="calendar-account" hidden>
+      <label for="calendar-email"><strong>Google email (optional)</strong></label>
+      <p class="small" id="calendar-help">Signed in to more than one Google account? Enter your approved email to open the calendar with that account.</p>
+      <input id="calendar-email" class="btn" type="email" size="16" maxlength="254" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="go" aria-describedby="calendar-help calendar-privacy">
+      <p class="small" id="calendar-privacy">The Hub website doesn’t save your email. Google receives it in the link, which may appear in your browser history.</p>
+    </div>
+    <div class="btns">
+      <a id="room-calendar" class="btn gold" href="https://script.google.com/macros/s/AKfycbyUyNCSTrgCuya7btp1zqbIKAN9_x6yAuNqDybGqSPuZIiXAFYvBjJXtV7VYePo3nWE/exec" target="_blank" rel="noopener noreferrer" aria-label="Check room availability (opens in a new tab)">Check room availability</a>
+      <a class="btn dark" href="https://docs.google.com/forms/d/e/1FAIpQLScaMZ0Uv79_wgFf6pOE6dR_B5tos7fa8Xv-C45GWStXgaqqWA/viewform" target="_blank" rel="noopener noreferrer" aria-label="Request a room without the calendar (opens in a new tab)">Request a room without the calendar</a>
+    </div>
+    <p class="small">If the calendar won’t open, use the room request form. Staff will check your dates before confirming.</p>
   </section>
 
   <section class="page">
@@ -74,10 +81,10 @@
     <div class="callout">
       <p>This form isn’t monitored for emergencies. For an urgent hazard or an immediate access problem, tell the Hub lead directly. Leave out guest names, medical details, card numbers and access codes.</p>
     </div>
-    <div class="btns"><a class="btn gold" href="https://script.google.com/macros/s/AKfycbyUyNCSTrgCuya7btp1zqbIKAN9_x6yAuNqDybGqSPuZIiXAFYvBjJXtV7VYePo3nWE/exec?service=facility" target="_blank" rel="noopener noreferrer" aria-label="Submit a facility work request (opens in a new tab)">Submit a facility work request</a></div>
+    <div class="btns"><a class="btn gold" href="https://docs.google.com/forms/d/e/1FAIpQLScLhJwzDBeQlQyRam3utgfZ31uYxD92yl3YbiQqI8ApFl6sVw/viewform" target="_blank" rel="noopener noreferrer" aria-label="Submit a facility work request (opens in a new tab)">Submit a facility work request</a></div>
   </section>
 
-  <p class="small">Trouble opening a link? If Google can’t open it, you may be signed in to more than one Google account. Open the link in an incognito or private window and sign in with the account the Hub approved for you.</p>
+  <p class="small">If Google shows the wrong account, choose “Switch account” on the form or open this page in a private window and sign in with your approved account.</p>
 
 </main>
 <footer><div class="in">
@@ -88,6 +95,7 @@
   <span class="legal">Central Outreach Hub is a program of Central United Church, which holds charitable registration 118844042RR0001 and issues tax receipts.</span>
   <span class="legal">&copy; 2026 Central Outreach Hub.</span>
 </div></footer>
+<script src="/partner-calendar.js" defer></script>
 <script src="/donate.js" defer></script>
 </body>
 </html>
