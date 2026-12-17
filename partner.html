@@ -81,7 +81,17 @@
     <div class="callout">
       <p>This form isn’t monitored for emergencies. For an urgent hazard or an immediate access problem, tell the Hub lead directly. Leave out guest names, medical details, card numbers and access codes.</p>
     </div>
-    <div class="btns"><a class="btn gold" href="https://docs.google.com/forms/d/e/1FAIpQLScLhJwzDBeQlQyRam3utgfZ31uYxD92yl3YbiQqI8ApFl6sVw/viewform" target="_blank" rel="noopener noreferrer" aria-label="Submit a facility work request (opens in a new tab)">Submit a facility work request</a></div>
+    <div id="facility-account" hidden>
+      <label for="facility-email"><strong>Google email for work requests (optional)</strong></label>
+      <p class="small" id="facility-help">Signed in to more than one Google account? Enter your approved email to open the work request with that account.</p>
+      <input id="facility-email" class="btn" type="email" size="16" maxlength="254" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="go" aria-describedby="facility-help facility-privacy">
+      <p class="small" id="facility-privacy">The Hub website doesn’t save your email. Google receives it in the link, which may appear in your browser history.</p>
+    </div>
+    <div class="btns">
+      <a id="facility-request" class="btn gold" href="https://script.google.com/macros/s/AKfycbyUyNCSTrgCuya7btp1zqbIKAN9_x6yAuNqDybGqSPuZIiXAFYvBjJXtV7VYePo3nWE/exec?service=facility" target="_blank" rel="noopener noreferrer" aria-label="Submit a facility work request (opens in a new tab)">Submit a facility work request</a>
+      <a class="btn dark" href="https://docs.google.com/forms/d/e/1FAIpQLScLhJwzDBeQlQyRam3utgfZ31uYxD92yl3YbiQqI8ApFl6sVw/viewform" target="_blank" rel="noopener noreferrer" aria-label="Open the facility Google Form directly (opens in a new tab)">Open the Google Form directly</a>
+    </div>
+    <p class="small">If the work request won’t open, use the direct Google Form. Both go to the same Hub team.</p>
   </section>
 
   <p class="small">If Google shows the wrong account, choose “Switch account” on the form or open this page in a private window and sign in with your approved account.</p>
@@ -95,7 +105,7 @@
   <span class="legal">Central Outreach Hub is a program of Central United Church, which holds charitable registration 118844042RR0001 and issues tax receipts.</span>
   <span class="legal">&copy; 2026 Central Outreach Hub.</span>
 </div></footer>
-<script src="/partner-calendar.js" defer></script>
+<script src="/partner-calendar.js?v=2" defer></script>
 <script src="/donate.js" defer></script>
 </body>
 </html>
