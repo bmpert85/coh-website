@@ -80,12 +80,12 @@ footer a+a {margin-left:1.5em}
   .identity img {width:39px;height:39px}
   .quick {gap:4px;font-size:17px}
   .hero,#downstairs,.kitchen,.visits {grid-template-columns:100%}
-  .tree {grid-row:1;aspect-ratio:auto;height:clamp(255px,72vw,385px);object-position:50% 64%}
+  .tree {grid-row:1;aspect-ratio:auto;height:max(255px,82vw);object-position:50% 65%}
   .appeal {padding:30px var(--gutter) 42px}
   h1 {font-size:clamp(49px,12vw,78px);line-height:1.08}
   h1 span {font-size:.62em}
   .appeal p,.actions {margin-top:1.15em}
-  .actions {font-size:clamp(16px,4.5vw,19px);justify-content:flex-start;gap:18px 6vw}
+  .actions {font-size:clamp(16px,4.2vw,19px);justify-content:space-between;gap:14px}
   #downstairs {gap:30px}
   .film {grid-row:auto}
   .visits {gap:15px;padding-block:36px}
